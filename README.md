@@ -171,5 +171,5 @@ Right now, I’m focused on agent workflows, applied ML, and scalable system des
 
   <br/>
 
-  <img width="390" align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=skupperr&hide=HTML,dockerfile,css&langs_count=8&layout=Donut&theme=radical&border_radius=10&size_weight=1&count_weight=0&exclude_repo=github-readme-stats" alt="top langs"/>
+  <img width="390" align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=skupperr&hide=HTML,dockerfile,css,Jupyter%20Notebook&langs_count=8&layout=Donut&theme=radical&border_radius=10&size_weight=1&count_weight=0&exclude_repo=github-readme-stats" alt="top langs"/>
 </div>
